@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " R",
+    "S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "guzhenren_jian_dao_extension:frame_probe"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "block.guzhenren_jian_dao_extension.frame_block": "Frame Block",
+  "item.guzhenren_jian_dao_extension.frame_probe": "Frame Probe",
+  "itemGroup.guzhenren_jian_dao_extension": "Guzhenren Jian Dao Extension",
+  "key.guzhenren_jian_dao_extension.open_owo_demo": "Open Owo Demo",
+  "message.guzhenren_jian_dao_extension.owo_demo.ping": "Owo UI responded from Guzhenren Jian Dao Extension.",
+  "screen.guzhenren_jian_dao_extension.owo_demo.body": "This proof screen is code-driven, centered, and ready for future client tooling.",
+  "screen.guzhenren_jian_dao_extension.owo_demo.close": "Close",
+  "screen.guzhenren_jian_dao_extension.owo_demo.hint": "Press O in-game to reopen this screen.",
+  "screen.guzhenren_jian_dao_extension.owo_demo.ping": "Ping chat",
+  "screen.guzhenren_jian_dao_extension.owo_demo.title": "Owo UI is wired"
+}

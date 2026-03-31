@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minecraft:stone"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "##",
+    "R#"
+  ],
+  "result": {
+    "count": 4,
+    "id": "guzhenren_jian_dao_extension:frame_block"
+  }
+}
